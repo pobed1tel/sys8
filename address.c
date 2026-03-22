@@ -12,7 +12,7 @@ int main(){
     printf("Адрес global_var:               %p\n", (void*)&global_var);
     printf("Адрес static_var_initialized:   %p\n", (void*)&static_var_initialized);
     printf("Адрес static_var_uninitialized: %p\n", (void*)&static_var_uninitialized);
-    printf("Адрес local_var:                %p\n", (void*)&global_var);
+    printf("Адрес local_var:                %p\n", (void*)&local_var);
     printf("Адрес heap_var (указатель):     %p\n", (void*)&heap_var); // адрес самого указателя
     printf("Адрес данных в heap var:        %p\n", (void*)heap_var); // адрес, на который указывает указатель
 
